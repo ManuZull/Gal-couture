@@ -1,0 +1,71 @@
+/* src/styles/Navbar.css */
+@font-face {
+  font-family: 'Montserrat';
+  src: url('../assets/fonts/Montserrat-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('../assets/fonts/Montserrat-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+.navbar {
+  background-color: #4B5320;
+  color: white;
+  padding: 1rem 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  font-family: 'Montserrat', sans-serif;
+}
+/* ... rest of the CSS ... */
+
+.navbar__inner {
+  max-width: 1200px; /* Professional container width */
+  margin: 0 auto; /* Center the content */
+  padding: 0 2rem; /* Increased horizontal padding for elegance */
+  display: flex; /* Flexbox for layout */
+  justify-content: space-between; /* Space between brand and nav */
+  align-items: center; /* Vertical centering */
+}
+
+.brand {
+  color: white; /* White text for brand */
+  text-decoration: none; /* Remove underline */
+  font-size: 1.8rem; /* Larger, professional font size */
+  font-weight: 700; /* Bold for emphasis */
+  letter-spacing: 1px; /* Slight spacing for sophistication */
+  transition: opacity 0.3s ease; /* Smooth transition for hover */
+}
+
+.brand:hover {
+  opacity: 0.9; /* Subtle fade on hover */
+}
+
+.nav {
+  display: flex; /* Flexbox for nav links */
+  gap: 1.5rem; /* Increased spacing between links */
+}
+
+.nav__link {
+  color: white; /* White text for links */
+  text-decoration: none; /* Remove underline */
+  font-size: 1.1rem; /* Professional font size */
+  font-weight: 500; /* Medium weight for readability */
+  padding: 0.5rem 1rem; /* Padding for clickable area */
+  border-radius: 4px; /* Slight rounding for modern look */
+  transition: all 0.3s ease; /* Smooth transition for hover/active states */
+}
+
+.nav__link:hover {
+  color: #E0E0E0; /* Lighter gray for a refined hover effect */
+  background-color: #3C3F2F; /* Slightly darker green background on hover */
+}
+
+.nav__link.is-active {
+  color: white; /* White text for active link */
+  background-color: #3C3F2F; /* Darker green for active state */
+  font-weight: 600; /* Slightly bolder for active link */
+}

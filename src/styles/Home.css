@@ -1,0 +1,80 @@
+/* src/styles/Home.css */
+.stack {
+  max-width: 1200px; /* Consistent container width */
+  margin: 0 auto; /* Center the content */
+  padding: 2rem; /* Generous padding for a professional look */
+}
+
+.stack.gap-md {
+  gap: 1.5rem; /* Consistent spacing between sections */
+}
+
+.stack--row {
+  display: flex; /* Flexbox for row layout */
+  align-items: center; /* Vertical centering */
+}
+
+.between {
+  justify-content: space-between; /* Space between elements */
+}
+
+.center {
+  text-align: center; /* Center text if needed */
+}
+
+h1 {
+  font-family: 'Montserrat', sans-serif; /* Match project font */
+  font-size: 2rem; /* Larger, professional heading */
+  font-weight: 700; /* Bold for emphasis */
+  color: #333; /* Dark gray for contrast */
+  margin: 0; /* Remove default margin */
+}
+
+.btn-primary {
+  background-color: #4B5320; /* Military green to match theme */
+  color: white; /* White text */
+  padding: 0.75rem 1.5rem; /* Comfortable padding */
+  border: none; /* Remove default border */
+  border-radius: 4px; /* Rounded corners for modern look */
+  font-family: 'Montserrat', sans-serif; /* Match font */
+  font-size: 1rem; /* Readable size */
+  font-weight: 500; /* Medium weight */
+  cursor: pointer; /* Hand cursor on hover */
+  transition: background-color 0.3s ease; /* Smooth transition */
+}
+
+.btn-primary:hover {
+  background-color: #3C3F2F; /* Darker green on hover */
+}
+
+.btn-primary:focus {
+  outline: none; /* Remove default focus outline */
+  box-shadow: 0 0 0 3px rgba(75, 83, 32, 0.3); /* Subtle focus ring */
+}
+
+.cargando {
+  font-family: 'Montserrat', sans-serif; /* Match font */
+  font-size: 1rem; /* Readable size */
+  color: #666; /* Medium gray for text */
+  margin: 0; /* Remove default margin */
+}
+
+@media (max-width: 768px) {
+  .stack {
+    padding: 1rem; /* Reduced padding on mobile */
+  }
+
+  .stack--row {
+    flex-direction: column; /* Stack elements vertically */
+    gap: 1rem; /* Space between stacked elements */
+  }
+
+  h1 {
+    font-size: 1.5rem; /* Smaller heading on mobile */
+  }
+
+  .btn-primary {
+    width: 100%; /* Full width button on mobile */
+    padding: 0.5rem 1rem; /* Adjusted padding */
+  }
+}

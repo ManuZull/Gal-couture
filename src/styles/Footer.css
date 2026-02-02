@@ -1,0 +1,22 @@
+/* src/styles/Footer.css */
+.footer {
+  background-color: #4B5320;
+  color: white;
+  padding: 1.5rem 0;
+  border-top: 1px solid #3C3F2F;
+  font-family: 'Montserrat', sans-serif;
+  text-align: center;
+  margin-bottom: auto;   /* ← lo empuja al final SIN sticky */
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+.page-center {
+ 
+}
+
+.content {
+  flex: 1 0 auto;   /* empuja el footer hacia abajo */
+}

@@ -1,0 +1,84 @@
+/* ----------  grid container  ---------- */
+.list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 3.5rem;               /* ← más separación entre tarjetas */
+  padding: 0 1rem;
+}
+
+/* ----------  identical card  ---------- */
+.uniform-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .08);
+  padding: 1.25rem 1.5rem;
+  min-height: 220px;
+}
+
+/* ----------  card sections  ---------- */
+.card__body { flex: 1 1 auto; }
+
+.card__footer-right {
+  display: flex;
+  gap: .5rem;
+  justify-content: flex-end; /* ← botones a la derecha */
+  margin-top: 1rem;
+}
+
+/* ----------  buttons  ---------- */
+.card__footer-right .btn-sm {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.875rem;
+  border-radius: 4px;
+}
+
+/* ----------  typography  ---------- */
+.card__title  { margin: 0 0 .25rem; font-size: 1.1rem; }
+.card__desc   { margin: 0 0 .5rem;  color: #555; flex: 1 1 auto; }
+.card__price  { margin: 0; font-size: 1rem; }
+
+/* ----------  centrador de la escalera  ---------- */
+.page-center {
+  display: flex;
+  justify-content: center;
+  padding: 0 1rem;
+}
+
+/* ----------  escalera  ---------- */
+.staircase {
+  display: flex;
+  flex-direction: column;
+  gap: 2.2rem;                 /* ← más espacio entre rectángulos */
+}
+
+/* ----------  rectángulo más extenso  ---------- */
+.stair-card {
+  width: 360px;           /* ← antes 520 px  →  ahora 360 px */
+  min-height: 180px;      /* ← antes 240 px  →  ahora 180 px */
+  padding: 1rem 1.25rem;  /* ← menos padding → rectángulo más chico */
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .08);
+  background: #fff;
+}
+
+/* contenedor centrado */
+.centered-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* ← centra horizontal */
+  gap: 1.8rem;          /* espacio entre tarjetas */
+  padding: 2rem 1rem;
+}
+
+/* tarjeta actual (mismo estilo, sin escalón) */
+.uniform-card {
+  width: 360px;
+  min-height: 180px;
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.08);
+  background: #fff;
+}

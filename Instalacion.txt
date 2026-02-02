@@ -1,0 +1,8 @@
+Terminal front
+Npm install
+
+npm start
+
+Terminal Backend
+Npm start  
+yes 
